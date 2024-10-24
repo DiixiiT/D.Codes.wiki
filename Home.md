@@ -4,7 +4,7 @@ The work on this portfolio focus on
 - Learning react
 - Learning CI/CD in Personal Project
 - Gaining more knowledge github and its features
-- Creating My own portfolio website
+- Creating a beatiful portfolio website
 
 The image is the first page created on Day 1
  
